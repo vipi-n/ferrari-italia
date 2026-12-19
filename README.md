@@ -4,14 +4,14 @@ A photorealistic, cinema-grade **Ferrari 458 Spider** 3D browser driving experie
 
 Built with **Three.js, TypeScript, Vite, WebGL2 (AgX + MSAA), Blender (`bpy`), and CC0 Poly Haven photogrammetry assets** — designed for a locked **60 FPS** with **strictly zero on-screen text**.
 
-![Ferrari 458 Spider Sunset Coast](media/hero_sunset.png)
+![Ferrari 458 Spider Sunset Coast](media/hero_sunset.jpg)
 
 <p align="center">
-  <img src="media/front_positano.png" width="49%" alt="Positano Front Profile" />
-  <img src="media/overhead_coast.png" width="49%" alt="Overhead Mediterranean Coast" />
+  <img src="media/front_positano.jpg" width="49%" alt="Positano Front Profile" />
+  <img src="media/overhead_coast.jpg" width="49%" alt="Overhead Mediterranean Coast" />
 </p>
 
-![Starry Night Triple Exhaust Fire](media/night_exhaust_fire.png)
+![Starry Night Triple Exhaust Fire](media/night_exhaust_fire.jpg)
 
 ---
 

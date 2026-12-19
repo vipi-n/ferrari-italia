@@ -18,7 +18,6 @@ export interface RealAssetBundle {
   stone: LoadedPBR;       // Real photographed castle_wall_varriation PBR
   roof: LoadedPBR;        // Real photographed clay_roof_tiles_02 PBR
   plaster: LoadedPBR;     // Real photographed painted_plaster_wall PBR
-  ferrariAO: THREE.Texture;
 
   ferrariGLB: THREE.Group;
   villaA: THREE.Group;
@@ -32,7 +31,6 @@ export interface RealAssetBundle {
   jungleTree: THREE.Group;
   junglePalm: THREE.Group;
   jungleFern: THREE.Group;
-  trafficGT: THREE.Group;
   rockFace: THREE.Group;
   streetLamp: THREE.Group;
 }
@@ -248,7 +246,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     stone,
     roof,
     plaster,
-    ferrariAO,
     ferrariGLB,
     villaA,
     villaB,
@@ -261,7 +258,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     jungleTree,
     junglePalm,
     jungleFern,
-    trafficGT,
     rockFace,
     streetLamp,
   ] = await Promise.all([
@@ -274,7 +270,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     loadPBR('stone', 1, 1),
     loadPBR('roof', 1, 1),
     loadPBR('plaster', 1, 1),
-    loadTex('./assets/textures/ferrari_ao.png', true, 1, 1),
     loadGLTF('./assets/models/ferrari_458_italia.glb'),
     loadGLTF('./assets/models/positano_villa_a.glb'),
     loadGLTF('./assets/models/positano_villa_b.glb'),
@@ -287,7 +282,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     loadGLTF('./assets/models/jungle_canopy_tree.glb'),
     loadGLTF('./assets/models/jungle_palm.glb'),
     loadGLTF('./assets/models/jungle_fern.glb'),
-    loadGLTF('./assets/models/traffic_gt.glb'),
     loadGLTF('./assets/models/rock_face_opt.glb'),
     loadGLTF('./assets/models/street_lamp_opt.glb'),
   ]);
@@ -329,7 +323,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     stone,
     roof,
     plaster,
-    ferrariAO,
     ferrariGLB,
     villaA,
     villaB,
@@ -342,7 +335,6 @@ export async function loadRealAssetBundle(): Promise<RealAssetBundle> {
     jungleTree,
     junglePalm,
     jungleFern,
-    trafficGT,
     rockFace,
     streetLamp,
   };

@@ -1,6 +1,11 @@
 import * as THREE from 'three';
 import { ItalianTrack, TrackSample } from './track';
-import { TrafficCar } from './traffic';
+
+export interface TrafficCar {
+  s: number;
+  laneOffset: number;
+  width: number;
+}
 
 export interface DriverInputs {
   throttle: number;   // 0..1
